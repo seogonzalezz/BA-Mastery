@@ -1,0 +1,48 @@
+# ==========================
+# Operating System
+# ==========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================
+# Visual Studio Code
+# ==========================
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+
+# Keep recommended extensions
+!.vscode/extensions.json
+
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.temp
+
+# ==========================
+# Environment
+# ==========================
+.env
+
+# ==========================
+# Mac
+# ==========================
+.AppleDouble
+.LSOverride
